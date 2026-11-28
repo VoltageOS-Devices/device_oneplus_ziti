@@ -27,6 +27,10 @@ TARGET_SCREEN_WIDTH := 1080
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/media/media_profiles_vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/media_profiles_vendor.xml
 
+# Display
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/display_id_4630946401738036098.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4630946401738036098.xml
+
 # Face unlock
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.face-service.oneplus
